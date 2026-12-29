@@ -1,0 +1,22 @@
+{
+  "id": "./",
+  "name": "Looplet 音乐播放器",
+  "short_name": "Looplet",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#0c1420",
+  "background_color": "#0c1420",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}

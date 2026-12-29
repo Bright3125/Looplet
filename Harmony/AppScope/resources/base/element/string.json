@@ -1,0 +1,12 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "Looplet"
+    },
+    {
+      "name": "mic_reason",
+      "value": "用于录制声音和跟唱音准练习"
+    }
+  ]
+}
