@@ -1,4 +1,4 @@
-const key='looplet-1.4.0-r1'
+const key='looplet-1.5.1-r1'
 const assets=['./','./index.html','./app.webmanifest','./icon-192.png','./icon-512.png']
 self.addEventListener('install',e=>e.waitUntil(caches.open(key).then(cache=>cache.addAll(assets))))
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('looplet-')&&k!==key).map(k=>caches.delete(k))))))
